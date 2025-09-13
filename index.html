@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MultiStep Register Form</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main class="main">
+      <form class="form">
+        <div class="step-wrapper">
+          <div class="step">
+            <div class="step-content" data-step="1">
+              <h1 class="step-heading">Register</h1>
+              <div class="step-input-wrapper">
+                <label for="name">Name</label>
+                <input
+                  class="step-input"
+                  type="text"
+                  placeholder="Enter your name"
+                  id="name"
+                  required
+                  name="name"
+                />
+              </div>
+
+              <div class="step-input-wrapper">
+                <label for="name">Email</label>
+                <input
+                  class="step-input"
+                  type="email"
+                  placeholder="Example@gmail.com"
+                  id="email"
+                  required
+                  name="email"
+                />
+              </div>
+            </div>
+
+            <div class="step-content hidden" data-step="2">
+              <h1 class="step-heading">Which topics are you interested in?</h1>
+              <!-- <div class="options"> -->
+              <!-- <p class="option">Software Development</p>
+                <p class="option">User Experience</p>
+                <p class="option">Graphic Design</p> -->
+              <fieldset id="topicsFieldSet" class="options">
+                <input
+                  type="checkbox"
+                  name="topics"
+                  value="Software Development"
+                  id="software_development"
+                />
+                <label for="software_development" class="option">
+                  Software Development
+                </label>
+
+                <input
+                  id="user_experience"
+                  type="checkbox"
+                  name="topics"
+                  value="User Experience"
+                />
+                <label for="user_experience" class="option"
+                  >User Experience</label
+                >
+
+                <input
+                  id="graphic_design"
+                  type="checkbox"
+                  name="topics"
+                  value="Graphic Design"
+                />
+                <label for="graphic_design" class="option"
+                  >Graphic Design</label
+                >
+              </fieldset>
+              <!-- </div> -->
+            </div>
+
+            <div class="step-content hidden" data-step="3">
+              <h1 class="step-heading">Summary</h1>
+              <div class="personal-info">
+                <div>
+                  <span class="key">Name:</span>
+                  <span class="value summary-name"></span>
+                </div>
+                <div>
+                  <span class="key">Email:</span>
+                  <span class="value summary-email"></span>
+                </div>
+              </div>
+
+              <div class="topics">
+                <span class="key">Topics:</span>
+                <ul class="topics-list"></ul>
+              </div>
+            </div>
+
+            <div class="continue-btn-wrapper">
+              <button class="continue-btn">Continue</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="blur-img">
+          <img src="blur-radial.png" alt="" />
+        </div>
+      </form>
+
+      <div class="dots-wrapper">
+        <p>Step <span class="current-step-number">1</span> of 3</p>
+        <div class="dots">
+          <div class="dot" data-dot="1"></div>
+          <div class="dot" data-dot="2"></div>
+          <div class="dot" data-dot="3"></div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
